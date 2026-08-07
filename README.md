@@ -4,5 +4,8 @@ rancher : Kubernetes Management Tool | Rancher, Deployment, Container, kubectl, 
 
 ## Objectives
 
+## Similar Skills Set
+- Alternative : Portainer, OpenShift, VMWare Tanzu
+
 
 ## In Progress
